@@ -1,0 +1,8 @@
+﻿# OPTIONAL: bass separation with Demucs (MIT). ~1 GB installed (CPU torch). Without it ToneMatch AI
+# analyses the full mix with a low-pass focus and marks results as less reliable.
+#   pip install -r requirements-separation.txt
+# The ~84 MB htdemucs model is downloaded on first use (or via My Equipment > Download separation model)
+# into %LOCALAPPDATA%\ToneMatchAI\models.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+demucs==4.1.0

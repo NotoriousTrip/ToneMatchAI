@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "checked": "2026-12-11",
+  "status_meaning": {
+    "verified": "The cited page was read and states this fact in its own words.",
+    "reported": "The cited page was checked through an automated summary only, or is a secondary/user-maintained source (e.g. Equipboard). Treat as likely, not proven.",
+    "estimate": "No source; a stylistic guess."
+  },
+  "artists": [
+    {
+      "name": "James Jamerson",
+      "aliases": ["Jamerson"],
+      "genres": ["motown", "soul"],
+      "facts": [
+        {"category": "bass", "value": "Fender Precision Bass", "status": "verified", "tags": ["p_bass"],
+         "sources": ["https://en.wikipedia.org/wiki/James_Jamerson"], "notes": "Switched to playing primarily an electric Fender Precision Bass."},
+        {"category": "strings", "value": "La Bella heavy-gauge flatwound strings", "status": "reported", "tags": ["flatwound"],
+         "sources": ["https://en.wikipedia.org/wiki/James_Jamerson"], "notes": "Checked via automated page summary."},
+        {"category": "technique", "value": "Plucked with the right index finger only ('The Hook')", "status": "reported", "tags": ["fingers"],
+         "sources": ["https://en.wikipedia.org/wiki/James_Jamerson"], "notes": "Checked via automated page summary."},
+        {"category": "amp", "value": "Ampeg B-15", "status": "reported", "tags": ["amp:vintage_tube"],
+         "sources": ["https://en.wikipedia.org/wiki/James_Jamerson"], "notes": "Named as his preferred amp for club gigs; checked via automated page summary."}
+      ]
+    },
+    {
+      "name": "Jaco Pastorius",
+      "aliases": ["Jaco"],
+      "genres": ["jazz fusion", "jazz"],
+      "facts": [
+        {"category": "bass", "value": "Fretless (de-fretted) 1962 Fender Jazz Bass", "status": "verified", "tags": ["j_bass", "fretless"],
+         "sources": ["https://en.wikipedia.org/wiki/Jaco_Pastorius"], "notes": "He removed the frets from his bass."},
+        {"category": "amp", "value": "Two Acoustic 360 amplifiers", "status": "reported", "tags": ["amp:vintage_solid_state"],
+         "sources": ["https://en.wikipedia.org/wiki/Jaco_Pastorius"], "notes": "Checked via automated page summary."}
+      ]
+    },
+    {
+      "name": "Cliff Burton",
+      "aliases": ["Burton"],
+      "genres": ["metal", "thrash metal"],
+      "facts": [
+        {"category": "bass", "value": "Rickenbacker 4001 (main bass)", "status": "verified", "tags": ["ric"],
+         "sources": ["https://en.wikipedia.org/wiki/Cliff_Burton"], "notes": ""},
+        {"category": "bass", "value": "Aria SB1000", "status": "verified", "tags": [],
+         "sources": ["https://en.wikipedia.org/wiki/Cliff_Burton"], "notes": "Played before his signature model."},
+        {"category": "pedals", "value": "Morley Power Wah Boost", "status": "verified", "tags": ["wah"],
+         "sources": ["https://en.wikipedia.org/wiki/Cliff_Burton"], "notes": "ToneMatch AI has no wah mapping."},
+        {"category": "pedals", "value": "Electro-Harmonix Big Muff", "status": "verified", "tags": ["fuzz"],
+         "sources": ["https://en.wikipedia.org/wiki/Cliff_Burton"], "notes": ""}
+      ]
+    },
+    {
+      "name": "Carol Kaye",
+      "aliases": ["Kaye"],
+      "genres": ["pop", "session", "soul"],
+      "facts": [
+        {"category": "bass", "value": "Fender Precision Bass (main instrument in the 1960s)", "status": "verified", "tags": ["p_bass"],
+         "sources": ["https://en.wikipedia.org/wiki/Carol_Kaye"], "notes": ""},
+        {"category": "technique", "value": "Plays primarily with a pick", "status": "verified", "tags": ["pick"],
+         "sources": ["https://en.wikipedia.org/wiki/Carol_Kaye"], "notes": ""}
+      ]
+    },
+    {
+      "name": "Paul McCartney",
+      "aliases": ["McCartney"],
+      "genres": ["rock", "pop"],
+      "facts": [
+        {"category": "bass", "value": "Höfner 500/1", "status": "reported", "tags": ["hofner"],
+         "sources": ["https://en.wikipedia.org/wiki/Paul_McCartney"], "notes": "Checked via automated page summary."},
+        {"category": "bass", "value": "Rickenbacker 4001S (favoured for recording from 1965)", "status": "reported", "tags": ["ric"],
+         "sources": ["https://en.wikipedia.org/wiki/Paul_McCartney"], "notes": "Checked via automated page summary."}
+      ]
+    },
+    {
+      "name": "John Paul Jones",
+      "aliases": [],
+      "genres": ["rock", "hard rock"],
+      "facts": [
+        {"category": "bass", "value": "1962 Fender Jazz Bass (used until 1976)", "status": "verified", "tags": ["j_bass"],
+         "sources": ["https://en.wikipedia.org/wiki/John_Paul_Jones_(musician)"], "notes": ""}
+      ]
+    },
+    {
+      "name": "Geddy Lee",
+      "aliases": [],
+      "genres": ["progressive rock", "rock"],
+      "facts": [
+        {"category": "bass", "value": "Fender Jazz Bass (Geddy Lee signature released 1998)", "status": "reported", "tags": ["j_bass"],
+         "sources": ["https://en.wikipedia.org/wiki/Geddy_Lee"], "notes": "Checked via automated page summary."},
+        {"category": "bass", "value": "Rickenbacker 4001", "status": "reported", "tags": ["ric"],
+         "sources": ["https://en.wikipedia.org/wiki/Geddy_Lee"], "notes": "Checked via automated page summary."}
+      ]
+    },
+    {
+      "name": "Flea",
+      "aliases": ["Michael Balzary"],
+      "genres": ["funk rock", "funk", "rock"],
+      "facts": [
+        {"category": "bass", "value": "Fender Jazz Bass (Flea Signature Active Jazz Bass; Custom Shop Jazz Bass on stage)", "status": "reported", "tags": ["j_bass"],
+         "sources": ["https://en.wikipedia.org/wiki/Flea_(musician)"], "notes": "Checked via automated page summary."},
+        {"category": "bass", "value": "Modulus Flea signature basses", "status": "reported", "tags": [],
+         "sources": ["https://en.wikipedia.org/wiki/Flea_(musician)"], "notes": "Checked via automated page summary."},
+        {"category": "amp", "value": "Gallien-Krueger 800RB / 2001RB", "status": "reported", "tags": ["amp:modern_solid_state"],
+         "sources": ["https://en.wikipedia.org/wiki/Flea_(musician)"], "notes": "Listed as amp models; checked via automated page summary."}
+      ]
+    },
+    {
+      "name": "Victor Wooten",
+      "aliases": ["Wooten"],
+      "genres": ["jazz fusion", "funk"],
+      "facts": [
+        {"category": "bass", "value": "Fodera basses", "status": "verified", "tags": ["modern_active"],
+         "sources": ["https://en.wikipedia.org/wiki/Victor_Wooten"], "notes": ""}
+      ]
+    },
+    {
+      "name": "Mike Dirnt",
+      "aliases": ["Dirnt"],
+      "genres": ["punk rock", "rock"],
+      "facts": [
+        {"category": "bass", "value": "1985 Fender Precision Bass (main bass on Dookie); Mike Dirnt signature Precision Bass", "status": "verified", "tags": ["p_bass"],
+         "sources": ["https://en.wikipedia.org/wiki/Mike_Dirnt"], "notes": ""}
+      ]
+    },
+    {
+      "name": "Bootsy Collins",
+      "aliases": ["Bootsy"],
+      "genres": ["funk"],
+      "facts": [
+        {"category": "bass", "value": "Custom star-shaped 'Space Bass'", "status": "verified", "tags": [],
+         "sources": ["https://en.wikipedia.org/wiki/Bootsy_Collins"], "notes": "His envelope-filter use is well known but was not found on this page, so it is not listed."}
+      ]
+    }
+  ]
+}

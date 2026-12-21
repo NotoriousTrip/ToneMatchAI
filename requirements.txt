@@ -1,0 +1,24 @@
+# Phase 1 runtime (Python 3.11, Windows 10/11 x64). Versions checked on PyPI 2026-12-11:
+# all publish Windows wheels usable by CPython 3.11.
+PySide6==6.12.1
+pywinauto==0.6.9
+comtypes==1.5.0
+pywin32==312 ; sys_platform == "win32"
+psutil==7.2.2
+pydantic==2.14.4
+
+# Development / tests
+pytest==9.2.0
+
+# Packaging (optional, Phase 6)
+# pyinstaller==6.22.3
+
+# Phase 3 audio analysis (required, light). Checked on PyPI 2026-12-11: Windows wheels for CPython 3.11.
+# FFmpeg for MP3/M4A comes inside imageio-ffmpeg; nothing to install by hand.
+numpy==2.4.6
+scipy==1.17.1
+soundfile==0.14.0
+soxr==1.2.0
+imageio-ffmpeg==0.8.2
+
+# Optional bass separation (~1 GB with CPU torch): see requirements-separation.txt

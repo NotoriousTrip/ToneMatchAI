@@ -1,0 +1,6 @@
+{
+  "matching_intensity_pct": 75,
+  "step_timeout_s": 15,
+  "import_timeout_s": 45,
+  "launch_openstudio_if_closed": false
+}

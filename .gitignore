@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Build outputs
+build/
+dist/
+*.zip
+*.exe
+
+# Logs, local data and secrets
+*.log
+.env
+/inspect.json
+*.nam
+
+# How-to working files (raw screenshots)
+docs/howto_source/raw/
+docs/howto_source/pdf_pages/

@@ -1,0 +1,31 @@
+[project]
+name = "tonematch-ai"
+version = "0.2.0"
+description = "Generate bass tones and apply them to OpenStudio's NAM Rack"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "PySide6==6.12.1",
+  "pywinauto==0.6.9",
+  "comtypes==1.5.0",
+  "pywin32==312; sys_platform == 'win32'",
+  "psutil==7.2.2",
+  "pydantic==2.14.4",
+  "numpy==2.4.6",
+  "scipy==1.17.1",
+  "soundfile==0.14.0",
+  "soxr==1.2.0",
+  "imageio-ffmpeg==0.8.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0"]
+build = ["pyinstaller==6.22.3"]
+# Optional and heavy (~1 GB). Install CPU torch from https://download.pytorch.org/whl/cpu.
+separation = ["torch==2.15.0", "demucs==4.1.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = [
+  "windows_integration: needs Windows + a running OpenStudio; skipped unless TONEMATCH_RUN_INTEGRATION=1",
+]

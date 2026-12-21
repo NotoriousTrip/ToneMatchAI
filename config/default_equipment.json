@@ -1,0 +1,14 @@
+{
+  "instrument": "Fender Squier Precision Bass",
+  "pickup": "Precision Bass-style split-coil pickup",
+  "bass_volume_pct": 100,
+  "bass_tone_pct": 80,
+  "amplifier_interface": "JOYO BA-30 Vibe Cube",
+  "connection": "Instrument cable into JOYO BA-30, then USB-C OTG to the Windows computer",
+  "physical_amp": {"gain": "9 o'clock", "bass": "12 o'clock", "middle": "12 o'clock", "treble": "12 o'clock",
+                    "mid_frequency": "12 o'clock", "compressor": "minimum", "otg_volume": "set for recording headroom"},
+  "daw": {"name": "OpenStudio", "input": "mono", "driver": "WASAPI", "sample_rates_hz": [44100, 48000],
+          "input_peak_dbfs": [-12, -6]},
+  "tone_preferences": ["warm", "round", "defined", "low metallic string noise", "clear low end",
+                       "audible D and G strings", "minimal muddiness", "minimal unwanted distortion"]
+}
