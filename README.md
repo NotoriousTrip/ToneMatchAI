@@ -40,4 +40,7 @@ Suggestions are estimates, and the app labels how confident it is.
 
 - [Developer notes](docs/DEVELOPER_NOTES.md): the build history, phase by phase. Some early status tables describe phase 1 only.
 - [OpenStudio findings](docs/OPENSTUDIO_FINDINGS.md): the preset format and how the connection works.
-- [Third-party licences](THIRD_PARTY_LICENSES.txt)
+
+## Licence
+
+ToneMatch AI's own code is under the [MIT licence](LICENSE). The software bundled in the app download keeps its own licences, listed in [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt).
